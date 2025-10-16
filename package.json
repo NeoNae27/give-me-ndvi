@@ -1,0 +1,22 @@
+{
+  "name": "give-me-ndvi",
+  "version": "1.0.0",
+  "description": "This small app used to convert gtiff images (landsat 4-5) to NDVI index",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "NDVI",
+    "Landsat",
+    "gtiff",
+    "converter"
+  ],
+  "author": "Nick (Neonae)",
+  "license": "ISC",
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "gdal-async": "^3.11.4"
+  },
+  "type": "module"
+}
